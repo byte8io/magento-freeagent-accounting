@@ -32,8 +32,8 @@
     ],
     "require": {
         "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0",
-        "byte8/module-core": "^3.0",
-        "byte8/module-client": "^1.0"
+        "byte8/module-core": "*",
+        "byte8/module-client": "*"
     },
     "autoload": {
         "files": [
