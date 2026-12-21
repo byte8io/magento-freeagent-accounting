@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.1](https://github.com/byte8io/magento-freeagent-accounting/compare/v1.2.0...v1.2.1) (2026-12-19)
+
+
+### Bug Fixes
+
+* relax byte8/module-core and byte8/module-client constraints ([cf9b227](https://github.com/byte8io/magento-freeagent-accounting/commit/cf9b227f76d7354e8c3e98690a0c44d6780f01ae))
+
 ## [1.2.0](https://github.com/byte8io/magento-freeagent-accounting/compare/v1.1.0...v1.2.0) (2026-09-26)
 
 
